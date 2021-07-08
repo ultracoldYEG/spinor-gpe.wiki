@@ -5,5 +5,5 @@ Follow these steps when building the documentation:
 3. Enter `$ make html`. All the lines should execute successfully.
 4. Check on the build by opening the `/docs/_build/html/index.html` file and verifying that it looks ok.
 5. Run the /preprocess.py file to generate the README.rst. This combines separate .rst files into a single file.
-6. Commit with `git` and push to the remote repository. You can verify on the [GitHub page](https://github.com/ultracoldYEG/spinor-gpe)that it was pushed correctly and that the README displays properly.
+6. Commit with `git` and push to the remote repository. You can verify on the [GitHub page](https://github.com/ultracoldYEG/spinor-gpe) that it was pushed correctly and that the README displays properly.
 7. Go to the [ReadTheDocs page](https://readthedocs.org/projects/spinor-gpe/) associated with this project and build the docs; this will take a while. (I don't have the webhook set up, so I have to do this manually.)
